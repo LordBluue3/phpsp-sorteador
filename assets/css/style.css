@@ -1,0 +1,105 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    text-align: center;
+    padding-top: 30px;
+}
+
+h1 {
+    color: #4F5D95;
+    margin-bottom: 10px;
+}
+
+/* Pista de corrida */
+.pista {
+    position: relative;
+    width: 900px;
+    margin: 20px auto;
+    background: #fff;
+    background-image: linear-gradient(0deg, #eee 1px, transparent 1px);
+    background-size: 100% 100px;
+    background-repeat: repeat-y;
+    border-left: 8px solid #4F5D95;
+    border-right: 8px dashed #e74c3c;
+    padding: 10px 0;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+}
+
+.elephpant-container {
+    position: relative;
+    height: 100px;
+    /* altura relativa à tela, cresce conforme aumenta a janela */
+    left: 0;
+    display: flex;
+    align-items: center;
+    z-index: 10;
+}
+
+.elephpant-container img {
+    width: auto;
+    height: 100%;
+    /* ocupa toda a altura do container */
+    transition: transform 0.2s;
+}
+
+
+.label-numero {
+    background: #4F5D95;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 10px;
+    min-width: 25px;
+}
+
+/* Botões e Inputs */
+form {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 60px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background: #4F5D95;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #3c4671;
+    transform: translateY(-2px);
+}
+
+.btn-largada {
+    background: #27ae60;
+    font-size: 1.2em;
+    margin-top: 20px;
+}
+
+.btn-largada:hover {
+    background: #219150;
+}
+
+#resultado {
+    margin-top: 20px;
+    min-height: 40px;
+    color: #333;
+}
+
+.pista {
+    overflow-x: auto;
+    /* white-space: nowrap; */
+}
